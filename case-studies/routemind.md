@@ -1,34 +1,19 @@
 # RouteMind
 
-[← Back](../README.md) · TypeScript, Next.js, Supabase, FastAPI, Google OR-Tools, OSRM · Built with Codex
+[Back to portfolio](../README.md) · TypeScript, Next.js, Supabase, FastAPI, OR-Tools, OSRM · Prototype
 
-## The problem
+## Problem and direction
 
-The shortest route isn't the one a courier can actually finish. Businesses have receiving hours, apartments take longer, and rural stops need grouping.
+I submitted requirements based on courier work: receiving windows, service times, rural grouping, backtracking, address confidence and manual correction. Route optimization uses mathematical constraints rather than an LLM; navigation is separate.
 
-## My direction
+## Implementation evidence
 
-I turned real courier needs into solver requirements:
+The surviving repository contains a Python/FastAPI/OR-Tools optimizer and web PWA. Inspection found fractional matrix inputs converted at the solver boundary and separate time/priority dimensions. The surviving implementation trail is primarily Codex/Sites, not established as Claude-built.
 
-- Business receiving and closing windows
-- Service-time estimates per stop (apartments take longer)
-- Review of low-confidence addresses
-- Rural clustering and backtracking penalties
-- Manual corrections that adjust future routes
+I reported broken upload and confirmation flows and requested an audit before further rebuilding.
 
-Route optimization is deliberately separate from navigation. RouteMind plans the route, then hands off to Google Maps.
+## Historical verification
 
-## What was built
+The August 1, 2026 baseline audit reported 35 frontend, 17 Python and two rendered-HTML tests passing (54 total), alongside lint/type/build checks. Those are report-backed, not independently rerun. The same audit identified material authorization, persistence and end-to-end gaps. Database-level tests were not run.
 
-- Mobile-first PWA: Next.js, TypeScript, Supabase with row-level security
-- Optimization service in Python using Google OR-Tools
-- Road distances from OSRM and OpenStreetMap, so no paid map APIs
-- Fractional matrix inputs converted correctly at the solver boundary
-
-## Verification
-
-**54 automated tests passing** (35 frontend, 17 Python, 2 rendered-HTML) and a clean TypeScript build. When I found broken user flows, I stopped further rebuilding and required an audit first.
-
-## Next steps
-
-Database tests, persistence and end-to-end flows.
+[Requirements](../specifications/routemind-requirements.md) · [Testing](../testing/README.md)

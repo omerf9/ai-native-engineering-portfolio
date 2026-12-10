@@ -1,24 +1,7 @@
 # Demos
 
-[← Back](../README.md)
+[Back to portfolio](../README.md)
 
-## Live
+Published prototype links are listed in [Deployed prototypes](../case-studies/shipped-apps.md). The main [portfolio website](https://omeryousif.com) is also available.
 
-| Project | Link |
-| --- | --- |
-| Portfolio (with "Ask O" assistant) | [omeryousif.com](https://omeryousif.com) |
-| Lexio | [lexio-eta.vercel.app](https://lexio-eta.vercel.app) |
-| AgentBase | [agentbase-cyan.vercel.app](https://agentbase-cyan.vercel.app) |
-| HookLab Studio | [hooklab-alpha.vercel.app](https://hooklab-alpha.vercel.app) |
-| Briefly | [briefly-neon-two.vercel.app](https://briefly-neon-two.vercel.app) |
-| CodeAtlas | [codeatlas-ten.vercel.app](https://codeatlas-ten.vercel.app) |
-| GymLog | [gymlog-orcin-psi.vercel.app](https://gymlog-orcin-psi.vercel.app) |
-
-## Screenshots
-
-<!-- Add images to demos/screenshots/ and link them here, e.g.: -->
-<!-- ![AI Voice Receptionist dashboard](screenshots/voice-receptionist.png) -->
-
-## Walkthrough video
-
-<!-- Add a 2-minute screen recording link here (YouTube unlisted or Loom) -->
+These links have not been functionally re-tested for this portfolio. No screenshots or recordings are currently included. A real local demonstration of AI Company or Orbit can be prepared separately; no private code or credentials are shared here.

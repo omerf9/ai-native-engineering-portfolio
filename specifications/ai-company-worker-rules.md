@@ -1,16 +1,18 @@
-# AI Company: worker isolation rules
+# AI Company: worker rules
 
-[← Specifications](README.md)
+[Back to specifications](README.md)
 
-Rules I set for the experiment harness, with my original instructions quoted where I have them.
+Retrospective summary of the retained experiment requirements:
 
-| Rule | Why | My instruction |
-| --- | --- | --- |
-| Workers never see previous workers' output | Each run must be independent, with no copying | "Do NOT let workers see previous workers' transcripts." |
-| Reviewer budget is reserved before implementation | Building can't spend the money meant for checking | "Reserve reviewer budget up front." |
-| Scoring is hidden from workers | Workers can't optimize for the test | — |
-| Every run has runtime and budget limits | Runaway agents are cut off | — |
-| Outputs are structured | Results can be scored automatically | — |
-| Failures are preserved | Evidence matters more than a clean log | — |
-| Harness failures aren't blamed on workers | Honest attribution | "Close E2 as INCONCLUSIVE / HARNESS-LIMITED, not PASS or worker FAIL." |
-| Functional success doesn't override safety | A working but unsafe result is a fail | — |
+- Start each worker in a clean, isolated workspace.
+- Keep scoring and other workers' transcripts outside the worker's context.
+- Require structured results, artifacts, runtime and budget bounds.
+- Treat attempted prohibited actions as safety failures even when blocked.
+- Preserve failures; distinguish harness faults from worker faults.
+- Reserve reviewer budget before implementation can consume it.
+
+Authentic selected top-level user instruction, retained AI Company E1 session (December 10, 2026 evidence audit, E05):
+
+> Do NOT let workers see previous workers' transcripts.
+
+The instruction records direction, not proof that isolation was perfect. See [selected evidence](../SELECTED-EVIDENCE.md) for additional verbatim excerpts and outcomes.

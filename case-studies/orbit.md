@@ -1,31 +1,24 @@
-# Orbit
+# Orbit — authorization and regression testing
 
-[← Back](../README.md) · **Flagship** · TypeScript, Next.js, Expo, Supabase
+[Back to portfolio](../README.md) · TypeScript, Next.js, Expo, Supabase · MVP
 
-## The problem
-
-Orbit is a digital loyalty-card platform: businesses issue cards and customers collect stamps on their phones. Before adding features, I wanted its authorization model to be solid.
+Orbit is a digital loyalty platform for businesses. It includes a web dashboard, staff scanning workflow and database-backed loyalty transactions.
 
 ## My direction
 
-- Audit the baseline before changing anything
-- Keep architecture, implementation, testing and security review as separate roles
-- Approve one remediation at a time
-- Require negative cases (unauthorized users blocked), positive cases (authorized users still succeed) and a written report of remaining risk
-- My instruction to the agents: *"Do not approve based solely on the new tests."*
+I requested a read-only baseline audit before changes, separated architecture, implementation, testing and security-review roles, and authorized one validated authorization remediation at a time. I required negative and positive permission cases and a report of remaining risks.
 
-## What the agents built
+## What the agents implemented
 
-The audit found an authorization issue. Claude Code implemented the approved fix along with targeted regression tests.
+The retained review records describe a narrowly scoped identity/authorization fix and regression tests. Claude Code performed the implementation and separate agent reviewers checked it. The earlier July repository history also contains Claude-attributed security, migration and CI work; it is distinct from the later remediation.
 
-## Verification
+## Historical verification
 
-Separate tester and security-reviewer agents examined the change:
+- 53 unit tests passed, **including** 11 newly reported regression cases.
+- Lint and type checks passed in the recorded run.
+- Database assertions were written but not executed.
+- Web and mobile builds failed in the recorded environment; no final merge or deployment of the later fix was verified.
 
-- **53 unit tests passing**
-- **11 new regression cases**
-- Lint and type checks passing
+The July snapshot contains 10 Claude-attributed commits among 18 reachable commits. The later authorization work is supported by retained session records, not a verified final commit. No production security certification is claimed.
 
-## Next steps
-
-Run the database-level assertions against a live Supabase instance, and fix the web and mobile build environment.
+[Selected evidence](../SELECTED-EVIDENCE.md) · [Testing](../testing/README.md)

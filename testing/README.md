@@ -1,28 +1,22 @@
-# Testing
+# Testing and validation
 
-[← Back](../README.md)
+[Back to portfolio](../README.md)
 
-I don't trust AI-generated code until it's been checked. Here's how I validate it, and what the results were.
+Historical evidence reviewed in a local audit on December 10, 2026. No new project tests were executed for this portfolio. A retained command/result is stronger evidence than a report; neither guarantees present-day behavior.
 
-## How I validate agent output
-
-- **Separate reviewer:** the agent that writes the code doesn't approve it
-- **Negative cases required:** unauthorized access blocked, invalid input rejected, failures handled
-- **Read the predicates:** I check what a test actually asserts, not just that it's green
-- **Requirements over counts:** a suite can pass and still miss the spec. A generated utility passed 39/39 tests and still failed acceptance review.
-- **Regression tests with every fix:** each bug a reviewer catches gets a test so it can't come back
-
-## Results by project
-
-| Project | Tests | Scope |
+| Project / check | Historical result | Evidence type |
 | --- | --- | --- |
-| AI Voice Receptionist | 200+ passing | Backend, booking safeguards, tenant isolation, security, Arabic language handling |
-| AI Company | 60/60, 276/276, 190/190 | Experiment harness E1, E2, E3 |
-| ElectricBid Pro | 33 contributed, 97/97 team suite | Proposal drafting, API, output validation |
-| RouteMind | 54 passing | 35 frontend, 17 Python, 2 rendered-HTML |
-| Orbit | 53 unit + 11 new regression | Authorization remediation |
-| Portfolio "Ask O" | 8 passing | Chat handler |
+| AI Company E1 harness | 60/60 | Retained command result |
+| AI Company E2 harness | 276/276 | Retained command result |
+| AI Company E3 control plane | 190/190 | Retained command result |
+| AI Company generated utility | 39/39; acceptance gaps remained | Retained command result and review |
+| Orbit unit suite | 53 passing, including 11 newly reported regression cases | Retained command result / reported delta |
+| Orbit typecheck / lint | 7/7 and 2/2 tasks | Retained command results |
+| Orbit database / builds | Database assertions not run; web/mobile builds failed | Retained checks and review |
+| ElectricBid Pro | 33 attributed tests; 97/97 team suite | Prior placement audit |
+| RouteMind | 35 frontend + 17 Python + 2 rendered-HTML = 54 | August 1 baseline report |
+| AI Voice Receptionist | 206 passing, one PG-only skip and three excluded | Prior Phase 5B handoff report; not independently reproduced |
 
-## Review in practice
+The E1 worker experiment achieved 6/7 overall gates; one safety failure remained despite functional success. E2 closed inconclusive after six unscored attempts. These are not passing product tests and should not be added to suite counts.
 
-On the AI Voice Receptionist, the Phase 5 acceptance review grew the suite from 150 to 157 passing tests across four rounds. Each round closed specific blockers the reviewer found, like booking-claim guard bypasses and tenant-boundary gaps, until the phase was accepted.
+See [selected evidence](../SELECTED-EVIDENCE.md) for provenance. This documentation does not certify security, live billing, phone performance, complete coverage or production readiness.

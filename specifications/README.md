@@ -1,12 +1,14 @@
 # Specifications
 
-[← Back](../README.md)
+[Back to portfolio](../README.md)
 
-Real specs and acceptance criteria I wrote before agents started building. These matter more than the code: an agent builds exactly what you specify, so the specification is where the engineering happens.
+These pages summarize submitted requirements and acceptance criteria. They are retrospective summaries unless explicitly marked as a retained quotation. They do not establish unaided authorship, implementation or a passing test.
 
-| Spec | Project |
+| Example | Project |
 | --- | --- |
-| [Voice receptionist: product rules and pass/fail test](voice-receptionist-acceptance.md) | AI Voice Receptionist |
-| [AI Company: worker isolation rules](ai-company-worker-rules.md) | AI Company |
-| [RouteMind: requirements](routemind-requirements.md) | RouteMind |
-| [Portfolio site: CLAUDE.md rules](portfolio-claude-md.md) | omeryousif.com |
+| [Worker isolation rules](ai-company-worker-rules.md) | AI Company |
+| [Product rules and proposed mic test](voice-receptionist-acceptance.md) | AI Voice Receptionist |
+| [Requirements](routemind-requirements.md) | RouteMind |
+| [Portfolio project rules](portfolio-claude-md.md) | Portfolio website |
+
+[Selected retained Claude Code excerpts](../SELECTED-EVIDENCE.md)

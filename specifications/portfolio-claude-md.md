@@ -1,21 +1,12 @@
-# Portfolio site: CLAUDE.md rules
+# Portfolio website: project rules
 
-[← Specifications](README.md)
+[Back to specifications](README.md)
 
-The project instructions I gave Claude Code for my portfolio site, [omeryousif.com](https://omeryousif.com).
+This is a summary of portfolio requirements, not a reproduced or authenticated original CLAUDE.md file.
 
-## Content rules
+- Do not invent achievements, production usage, employment details or project capabilities.
+- Label unfinished features and avoid claiming sole ownership of group coursework.
+- Use a shared project-data source for the website and its assistant where practical.
+- Preview locally; deployment requires approval.
 
-- Never invent achievements, production usage, employment details or project capabilities
-- Anything temporary must be clearly labeled as a placeholder
-- Leave out group coursework projects that weren't mine alone
-
-## Architecture rules
-
-- `projects.json` is the single source of truth. The pages and the AI assistant both read from it, so one edit updates both.
-- The "Ask O" assistant answers only from facts in `projects.json`, runs as a rate-limited serverless function, and has its own automated tests.
-
-## Process rules
-
-- Build and preview locally
-- Nothing gets deployed without my approval
+The original project instruction file and current implementation have not been independently verified for this page.

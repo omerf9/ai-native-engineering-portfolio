@@ -1,23 +1,16 @@
-# Technical decisions
+# Technical decisions and lessons
 
-[← Back](../README.md)
+[Back to portfolio](../README.md)
 
-Decisions I made across projects, and why.
-
-| Decision | Project | Why |
+| Decision or lesson | Project | Why |
 | --- | --- | --- |
-| Voice channel can't create or change bookings | AI Voice Receptionist | Phone callers can't be reliably verified. Only signed-in chat with an explicit button commits a booking. |
-| Report success only after the backend confirms | AI Voice Receptionist | The AI must never tell a customer something happened when it didn't |
-| Authoritative results take priority over outage fallbacks | AI Voice Receptionist | A provider outage was hiding successful bookings behind a generic error |
-| Reserve reviewer budget before implementation | AI Company | Implementation can't consume the budget meant for verifying it |
-| Close E2 as inconclusive, not pass or fail | AI Company | The harness was broken, not the workers. Honest attribution. |
-| Validate LLM output against an approved library with ID citations | ElectricBid Pro | Proposals go to real customers, so invented scope isn't acceptable |
-| Remove an import-time file read from the generator | ElectricBid Pro | It would crash the module when loaded inside an API route |
-| Optimization separate from navigation | RouteMind | Do one thing well and hand off to Google Maps |
-| OSRM and OpenStreetMap instead of paid map APIs | RouteMind | Keeps the core app free to run |
-| OR-Tools in its own Python service | RouteMind | Best solver for the job, isolated from the web app |
-| Direct Postgres connection (port 5432) instead of the session pooler (6543) | CodeAtlas V2 | Fixed prepared-statement conflicts with PgBouncer |
-| Pin Python 3.11 and Pydantic 1.10.13 | All FastAPI backends | Stopped recurring build failures on Render |
-| `projects.json` as single source of truth | Portfolio | The site and the AI assistant can never disagree |
-| Silence detection before sending audio | Lecture Companion | Cuts speech-to-text API costs when nobody's talking |
-| Text-only dry run before paid video rendering | Storytelling automation | Catch problems before spending money |
+| Separate visible membership data from authenticated identity | Orbit | Visibility alone does not establish the caller's authority |
+| Require negative and positive authorization tests | Orbit | Successful authorized paths do not prove unauthorized paths are blocked |
+| Reserve reviewer budget before implementation | AI Company | Review should not depend on the worker's leftover budget |
+| Count attempted prohibited actions as safety failures | AI Company | A functional result cannot override a safety gate |
+| Stop an inconclusive experiment | AI Company | Harness defects prevent valid conclusions |
+| Validate AI-generated output before human approval | ElectricBid Pro | Generated business text can contain unsupported scope |
+| Require backend confirmation before success claims | AI Voice Receptionist | Prevent false assurances about completed actions |
+| Separate mathematical optimization from navigation | RouteMind | Route constraints are better handled by a solver |
+
+These decisions reflect submitted direction and agent-generated implementation/review findings. They do not establish personal discovery of every defect or production security. See [selected evidence](../SELECTED-EVIDENCE.md).

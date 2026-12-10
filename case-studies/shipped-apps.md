@@ -1,22 +1,18 @@
-# Shipped apps
+# Deployed prototypes
 
-[← Back](../README.md)
+[Back to portfolio](../README.md)
 
-Six full-stack AI apps I built and deployed in 2026, each with a React frontend on Vercel and a FastAPI backend on Render.
+Additional full-stack AI prototypes with published demo URLs. These are not claims of commercial production readiness, active customers or current availability. The links have not been functionally re-tested for this portfolio.
 
-| App | What it does | Key tech | Live |
-| --- | --- | --- | --- |
-| **Lexio** | Ask questions about any PDF and get answers with page citations | RAG, embeddings, cosine similarity, FastAPI | [lexio-eta.vercel.app](https://lexio-eta.vercel.app) |
-| **AgentBase** | AI lead qualification with five industry agents (real estate, clinic, barbershop, law firm, auto) and HOT/WARM/COLD scoring | LLM agents, lead dashboard | [agentbase-cyan.vercel.app](https://agentbase-cyan.vercel.app) |
-| **HookLab Studio** | Scores ad creatives on hook strength, retention, CTA and pacing, and writes rewrites | Vision AI, Whisper for video audio | [hooklab-alpha.vercel.app](https://hooklab-alpha.vercel.app) |
-| **Briefly** | Summarizes text, audio and YouTube links into TL;DR, key points and action items | Whisper, transcript API | [briefly-neon-two.vercel.app](https://briefly-neon-two.vercel.app) |
-| **CodeAtlas** | GitHub repo intelligence: file tree, architecture analysis, stack detection and AI Q&A over the code | FastAPI, LLM API | [codeatlas-ten.vercel.app](https://codeatlas-ten.vercel.app) |
-| **GymLog** | AI gym coach with progress tracking and plateau detection | PWA, LLM API | [gymlog-orcin-psi.vercel.app](https://gymlog-orcin-psi.vercel.app) |
+| App | Focus | Demo |
+| --- | --- | --- |
+| Lexio | PDF question answering with page references, RAG and embeddings | [Demo](https://lexio-eta.vercel.app) |
+| AgentBase | Configurable AI lead qualification prototypes | [Demo](https://agentbase-cyan.vercel.app) |
+| HookLab Studio | AI-assisted creative feedback and rewrites | [Demo](https://hooklab-alpha.vercel.app) |
+| Briefly | AI summaries from text and media inputs | [Demo](https://briefly-neon-two.vercel.app) |
+| CodeAtlas | Bounded GitHub repository analysis and Q&A | [Demo](https://codeatlas-ten.vercel.app) |
+| GymLog | AI fitness coaching and progress tracking prototype | [Demo](https://gymlog-orcin-psi.vercel.app) |
 
-Also built: a WhatsApp AI trainer (Python, FastAPI, Supabase, Twilio, APScheduler) with an automatic progression engine and four coaching personalities.
+Selected public source repositories: [Lexio](https://github.com/omerf9/lexio), [AgentBase](https://github.com/omerf9/agentbase), [CodeAtlas](https://github.com/omerf9/codeatlas).
 
-## Lessons from shipping these
-
-- **Deploys:** pinned Python 3.11 and Pydantic 1.10.13 in `render.yaml` to stop build failures across all backends
-- **Security:** after a secret-scanning alert, I revoked and rotated the keys, scrubbed `.env` files from git history, and verified all nine repos were clean before making them public
-- **PDF parsing:** replaced PyMuPDF with pypdf when it failed to build on the host
+These projects illustrate additional product scope. The strongest retained evidence of Claude Code implementation is in [AI Company](ai-company.md) and [Orbit](orbit.md); original Claude implementation sessions for these six prototypes were not established in the December 10 evidence audit.
