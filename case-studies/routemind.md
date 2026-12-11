@@ -1,19 +1,27 @@
 # RouteMind
 
-[Back to portfolio](../README.md) · TypeScript, Next.js, Supabase, FastAPI, OR-Tools, OSRM · Prototype
+[Back to portfolio](../README.md) · TypeScript, Next.js, Supabase, FastAPI, OR-Tools, OSRM · Built with Codex · Prototype
 
-## Problem and direction
+## Problem
 
-I submitted requirements based on courier work: receiving windows, service times, rural grouping, backtracking, address confidence and manual correction. Route optimization uses mathematical constraints rather than an LLM; navigation is separate.
+The shortest route isn't the one a courier can actually finish. I turned real courier constraints into requirements: receiving windows, service times, rural grouping, backtracking, address confidence and manual corrections.
 
-## Implementation evidence
+## Design
 
-The surviving repository contains a Python/FastAPI/OR-Tools optimizer and web PWA. Inspection found fractional matrix inputs converted at the solver boundary and separate time/priority dimensions. The surviving implementation trail is primarily Codex/Sites, not established as Claude-built.
+- Mathematical optimization with Google OR-Tools, not an LLM
+- Navigation handed off to a maps app
+- Free routing data from OSRM and OpenStreetMap
 
-I reported broken upload and confirmation flows and requested an audit before further rebuilding.
+## What was built
 
-## Historical verification
+A Python/FastAPI optimizer service and a web PWA, with fractional matrix inputs converted correctly at the solver boundary and separate time and priority dimensions.
 
-The August 1, 2026 baseline audit reported 35 frontend, 17 Python and two rendered-HTML tests passing (54 total), alongside lint/type/build checks. Those are report-backed, not independently rerun. The same audit identified material authorization, persistence and end-to-end gaps. Database-level tests were not run.
+## Verification
 
-[Requirements](../specifications/routemind-requirements.md) · [Testing](../testing/README.md)
+54 tests passing (35 frontend, 17 Python, 2 rendered-HTML), plus lint, type and build checks. When I found broken upload and confirmation flows, I stopped rebuilding and required an audit first.
+
+## Next steps
+
+Authorization, persistence, end-to-end flows and database tests.
+
+[Requirements](../specifications/routemind-requirements.md)

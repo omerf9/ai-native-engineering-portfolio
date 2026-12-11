@@ -2,17 +2,23 @@
 
 [Back to portfolio](README.md)
 
-I use AI coding agents for implementation while directing technical requirements, reviewing results and evaluating engineering trade-offs. The following is a retrospective description of my recorded workflow, not an original project instruction file.
+Agents do most of the implementation. My job is deciding what gets built, keeping changes bounded, and deciding whether the result is good enough to accept.
 
-1. **Specify:** submit the business outcome, constraints, exclusions and observable acceptance criteria.
-2. **Inspect:** request a baseline architecture, security and coverage review before changing existing code.
-3. **Delegate:** separate planning, implementation, testing and security-review roles where practical. Agent role separation is not an OS-level security boundary.
-4. **Verify:** require command output, targeted negative cases and review of the actual diff and test assertions. Where possible, keep scoring independent of the worker.
-5. **Classify failures:** distinguish product defects, safety failures, harness defects and infrastructure limitations.
-6. **Accept or stop:** compare results against the requirements, preserve unsuccessful runs and stop when evidence is insufficient.
+1. **Specify:** the business outcome, constraints, exclusions and observable acceptance criteria.
+2. **Inspect:** a read-only baseline review of architecture, security and test coverage before changing existing code.
+3. **Delegate:** separate planning, implementation, testing and security-review roles.
+4. **Verify:** command output, targeted negative cases, and review of the actual diff and test assertions. Scoring stays independent of the worker where possible.
+5. **Classify failures:** product defect, safety failure, harness defect or infrastructure limit, because each one needs a different fix.
+6. **Accept or stop:** compare the result against the requirements, keep failed runs as evidence, and stop when the evidence doesn't support a conclusion.
 
-Examples: [Orbit](case-studies/orbit.md) used a narrowly scoped authorization remediation; [AI Company](case-studies/ai-company.md) retained a safety failure and closed an inconclusive experiment; [RouteMind](case-studies/routemind.md) exposed gaps despite reported passing tests.
+## In practice
 
-I use Claude Code, Codex, Git/GitHub, automated tests and project-level instructions. Separate agent review helps reduce self-review dependence but is not independent human security certification. Agents performed much of the implementation and technical investigation; I do not claim unaided authorship of every specification or manual authorship of all code.
+- **[Orbit](case-studies/orbit.md):** read-only audit first, then one validated finding fixed at a time
+- **[AI Company](case-studies/ai-company.md):** a functionally correct worker still failed on safety, and an experiment with a broken harness was closed as inconclusive instead of passed
+- **[RouteMind](case-studies/routemind.md):** I stopped rebuilding and required an audit when user flows broke despite passing tests
 
-See [selected evidence](SELECTED-EVIDENCE.md) for actual retained instructions and historical records.
+## Tools
+
+Claude Code, Codex, CLAUDE.md project instructions, Git/GitHub, automated test suites.
+
+My actual instructions are in [Selected evidence](SELECTED-EVIDENCE.md).

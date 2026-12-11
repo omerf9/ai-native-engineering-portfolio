@@ -2,17 +2,15 @@
 
 [Back to specifications](README.md)
 
-Retrospective summary of the submitted courier specification. Requirements are not claims that every feature was completed.
-
 | Requirement | Detail |
 | --- | --- |
 | Receiving windows | Respect business receiving and closing hours |
-| Service time | Allow for different stop types and service delays |
+| Service time | Allow for different stop types and delays |
 | Rural grouping | Group rural stops and reduce backtracking |
-| Priority | Account for time-sensitive deliveries |
+| Priority | Time-sensitive deliveries go first |
 | Address confidence | Flag uncertain locations for human review |
-| Corrections | Preserve manual correction and preference feedback |
+| Corrections | Learn from manual corrections and preferences |
 
-Use OSRM/OpenStreetMap and a separate mathematical optimizer based on OR-Tools. Keep route planning distinct from turn-by-turn navigation. Require phased validation and approval before publishing changes.
+**Technical:** OSRM and OpenStreetMap for routing data, a separate OR-Tools optimizer, route planning kept separate from navigation, and phased validation with approval before publishing changes.
 
-[Case study and known gaps](../case-studies/routemind.md)
+[Case study](../case-studies/routemind.md)

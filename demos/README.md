@@ -2,15 +2,13 @@
 
 [Back to portfolio](../README.md)
 
-Published prototype links are listed in [Deployed prototypes](../case-studies/shipped-apps.md). The main [portfolio website](https://omeryousif.com) is also available.
-
-## Application screenshots
-
-| App | Captured screens |
-| --- | --- |
-| [Orbit](../case-studies/orbit.md#screenshots) | Public loyalty card preview and business registration form |
-| [Lexio](../case-studies/shipped-apps.md#lexio) | PDF upload interface |
-| [AgentBase](../case-studies/shipped-apps.md#agentbase) | Business demo and filtered lead dashboard in its empty state |
-| [CodeAtlas](../case-studies/shipped-apps.md#codeatlas) | Repository analysis form with a public repository URL entered |
-
-These screenshots come from the deployed web apps. No account was created or AI workflow started during capture.
+| App | Live | Screens |
+| --- | --- | --- |
+| Portfolio | [omeryousif.com](https://omeryousif.com) | — |
+| Orbit | [orbit-web-sage.vercel.app](https://orbit-web-sage.vercel.app/) | [Loyalty card and business onboarding](../case-studies/orbit.md) |
+| Lexio | [lexio-eta.vercel.app](https://lexio-eta.vercel.app) | [PDF upload](../case-studies/shipped-apps.md#lexio) |
+| AgentBase | [agentbase-cyan.vercel.app](https://agentbase-cyan.vercel.app) | [Business demo and lead dashboard](../case-studies/shipped-apps.md#agentbase) |
+| CodeAtlas | [codeatlas-ten.vercel.app](https://codeatlas-ten.vercel.app) | [Repository analysis](../case-studies/shipped-apps.md#codeatlas) |
+| HookLab Studio | [hooklab-alpha.vercel.app](https://hooklab-alpha.vercel.app) | — |
+| Briefly | [briefly-neon-two.vercel.app](https://briefly-neon-two.vercel.app) | — |
+| GymLog | [gymlog-orcin-psi.vercel.app](https://gymlog-orcin-psi.vercel.app) | — |

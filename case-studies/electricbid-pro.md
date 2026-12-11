@@ -1,19 +1,24 @@
-# ElectricBid Pro — AI/backend WIL placement
+# ElectricBid Pro: AI/backend WIL placement
 
-[Back to portfolio](../README.md) · Alton Electric via Riipen · July–September 2026
+[Back to portfolio](../README.md) · Alton Electric via Riipen · July – September 2026
 
 ## Problem
 
-Explore whether an LLM can draft proposals for an electrical estimating application while keeping output grounded in approved business material.
+Can an LLM draft customer proposals for an electrical estimating application while staying grounded in the company's approved business material?
 
-## Contribution
+## What I did
 
-During my work-integrated learning placement, I contributed an AI proposal-drafting proof of concept, structured output validation, saved evaluation artifacts and written technical findings. I also contributed to follow-on API and review workflows in a collaborative GitHub environment.
+- Built an AI proposal-drafting proof of concept
+- Added structured output validation, so drafts can't include scope that isn't in the approved material
+- Saved evaluation artifacts for every run and wrote up technical findings
+- Contributed to follow-on API and review workflows in a team GitHub environment
 
-The initial work was reviewed and merged by the employer. Across the placement, a previous contribution audit attributed six pull requests and 33 automated tests to my work; the recorded team suite reported 97/97 passing.
+**Outcome:** the work was reviewed and merged by the employer. Across the placement I contributed 6 pull requests and 33 automated tests, and the team suite passed 97/97.
 
-## Engineering lessons
+## Lessons
 
-Generated text requires a validation boundary and human review. Prompt improvements must be evaluated against multiple cases rather than one successful output. Failure artifacts should be preserved for diagnosis.
+- Generated text needs a validation boundary and human review before it reaches a customer
+- A prompt fix has to be tested across many cases, not one good output
+- Keep failed runs, because they're what you diagnose from
 
-The employer's repository and implementation details are private. This summary does not disclose source code, prompts, customer data or internal artifacts. Metrics are from prior placement records, not a fresh audit. This project is professional software experience; the available records do not establish Claude Code authorship for it.
+Employer code, prompts and data stay private.

@@ -2,11 +2,9 @@
 
 [Back to specifications](README.md)
 
-This is a summary of portfolio requirements, not a reproduced or authenticated original CLAUDE.md file.
+Rules I set for Claude Code on [omeryousif.com](https://omeryousif.com):
 
-- Do not invent achievements, production usage, employment details or project capabilities.
-- Label unfinished features and avoid claiming sole ownership of group coursework.
-- Use a shared project-data source for the website and its assistant where practical.
-- Preview locally; deployment requires approval.
-
-The original project instruction file and current implementation have not been independently verified for this page.
+- Never invent achievements, production usage, employment details or project capabilities
+- Label unfinished features, and never claim sole ownership of group coursework
+- One shared project-data file feeds both the website and its "Ask O" AI assistant, so they can't disagree
+- Preview locally, and nothing gets deployed without my approval

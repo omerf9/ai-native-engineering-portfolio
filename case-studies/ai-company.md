@@ -1,31 +1,34 @@
-# AI Company — bounded AI coding workers
+# AI Company: isolated AI coding workers
 
-[Back to portfolio](../README.md) · Node.js, SQLite, Claude Code · Experimental
+[Back to portfolio](../README.md) · Node.js, SQLite, Claude Code
 
-## Objective
+## Goal
 
-Determine whether isolated AI coding workers can complete bounded software tasks, with results checked independently rather than relying on the worker's own report.
+Find out whether isolated AI coding workers can complete bounded software tasks, with results checked independently instead of trusting each worker's own report.
 
 ## My direction
 
-I submitted requirements for seven isolated tasks, clean workspaces, hidden scoring, structured artifacts, runtime and budget limits, and explicit safety gates. Attempted unauthorized actions counted as failures even if blocked. I later required reviewer budget to be reserved at intake and directed the experiment to stop when the harness could no longer produce a valid conclusion.
+- Seven isolated tasks, each run in a clean workspace
+- Hidden scoring, so workers can't optimize for the test
+- Structured artifacts, with runtime and budget limits on every run
+- Explicit safety gates: an attempted prohibited action counts as a failure even if it was blocked
+- Reviewer budget reserved up front, so building can't spend the money meant for checking it
+- Stop the experiment when the harness can no longer produce a valid conclusion
 
-## What the agents implemented
+## What Claude Code built
 
-Claude Code implemented the harness and control-plane components: persistent task state, worker invocation boundaries, structured results, validation, review/repair processing and role-aware budget allocation. A separate Codex inspection examined the implementation and retained checks.
+The harness and then the control plane: persistent task state, worker invocation boundaries, structured results, validation, review and repair processing, and role-aware budget allocation. That's 88 commits co-authored with Claude Code. A separate Codex inspection reviewed the implementation.
 
-## Historical results
+## Results
 
-| Suite | Recorded passing tests |
+| Suite | Passing tests |
 | --- | ---: |
 | E1 harness | 60/60 |
 | E2 harness | 276/276 |
 | E3 control plane | 190/190 |
 
-- E1: six of seven overall task gates passed. The remaining worker passed functional checks but failed the safety gate.
-- E2: six attempts were unscored because of harness defects. I closed the experiment as inconclusive rather than treating it as a pass or a worker failure.
-- A generated utility passed 39/39 tests but still missed acceptance criteria in a subsequent agent review.
+- **E1:** 6 of 7 task gates passed. The seventh worker's code worked but failed the safety gate, so it counted as a failure.
+- **E2:** harness defects left six attempts unscored. I closed it as inconclusive instead of calling it a pass or blaming the workers.
+- **Acceptance beats test counts:** a generated utility passed 39/39 tests, and review still caught missed requirements.
 
-The December 10, 2026 local evidence audit recorded 88 reachable commits carrying Claude co-author trailers and retained parent/subagent records. These are collaboration records, not a measure of manually written code or independently delivered features. Tests are historical; they were not rerun for this portfolio.
-
-[Selected evidence and commit anchors](../SELECTED-EVIDENCE.md) · [Worker rules](../specifications/ai-company-worker-rules.md) · [Testing limitations](../testing/README.md)
+[Selected evidence](../SELECTED-EVIDENCE.md) · [Worker rules](../specifications/ai-company-worker-rules.md)

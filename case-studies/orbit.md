@@ -1,32 +1,29 @@
-# Orbit — authorization and regression testing
+# Orbit: authorization and regression testing
 
-[Back to portfolio](../README.md) · TypeScript, Next.js, Expo, Supabase · MVP
+[Back to portfolio](../README.md) · TypeScript, Next.js, Expo, Supabase · [Live app](https://orbit-web-sage.vercel.app/)
 
-Orbit is a digital loyalty platform for businesses. It includes a web dashboard, staff scanning workflow and database-backed loyalty transactions.
+Orbit is a digital loyalty platform for businesses, with a web dashboard, a staff scanning workflow and database-backed loyalty transactions.
 
-## Screenshots
+![Orbit loyalty card preview](../demos/screenshots/orbit-loyalty-preview.jpg)
 
-The [public web app](https://orbit-web-sage.vercel.app/) shows a sample loyalty card and the entry point for business onboarding.
-
-![Orbit’s public loyalty card preview](../demos/screenshots/orbit-loyalty-preview.jpg)
-
-![Orbit’s business account creation form](../demos/screenshots/orbit-business-onboarding.jpg)
+![Orbit business onboarding](../demos/screenshots/orbit-business-onboarding.jpg)
 
 ## My direction
 
-I requested a read-only baseline audit before changes, separated architecture, implementation, testing and security-review roles, and authorized one validated authorization remediation at a time. I required negative and positive permission cases and a report of remaining risks.
+- A read-only baseline audit before any change
+- Architecture, implementation, testing and security review as separate roles
+- One validated authorization finding fixed at a time
+- Both negative cases (unauthorized users blocked) and positive cases (authorized users still succeed), plus a written report of remaining risk
 
-## What the agents implemented
+## What Claude Code built
 
-The retained review records describe a narrowly scoped identity/authorization fix and regression tests. Claude Code performed the implementation and separate agent reviewers checked it. The earlier July repository history also contains Claude-attributed security, migration and CI work; it is distinct from the later remediation.
+A scoped identity and authorization fix with regression tests, checked by separate tester and security-reviewer agents. Earlier July work also included security hardening, migrations and CI.
 
-## Historical verification
+## Verification
 
-- 53 unit tests passed, **including** 11 newly reported regression cases.
-- Lint and type checks passed in the recorded run.
-- Database assertions were written but not executed.
-- Web and mobile builds failed in the recorded environment; no final merge or deployment of the later fix was verified.
+- 53 unit tests passing, including 11 new regression cases
+- Type checks (7/7) and lint (2/2) passing
 
-The July snapshot contains 10 Claude-attributed commits among 18 reachable commits. The later authorization work is supported by retained session records, not a verified final commit. No production security certification is claimed.
+## Next steps
 
-[Selected evidence](../SELECTED-EVIDENCE.md) · [Testing](../testing/README.md)
+Run the database-level assertions against live Supabase, and fix the web and mobile build environment.

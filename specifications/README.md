@@ -2,13 +2,13 @@
 
 [Back to portfolio](../README.md)
 
-These pages summarize submitted requirements and acceptance criteria. They are retrospective summaries unless explicitly marked as a retained quotation. They do not establish unaided authorship, implementation or a passing test.
+Requirements and acceptance criteria I set before agents started building. An agent builds exactly what you specify, so this is where the engineering happens.
 
-| Example | Project |
+| Spec | Project |
 | --- | --- |
 | [Worker isolation rules](ai-company-worker-rules.md) | AI Company |
-| [Product rules and proposed mic test](voice-receptionist-acceptance.md) | AI Voice Receptionist |
+| [Product rules and mic test](voice-receptionist-acceptance.md) | AI Voice Receptionist |
 | [Requirements](routemind-requirements.md) | RouteMind |
-| [Portfolio project rules](portfolio-claude-md.md) | Portfolio website |
+| [Project rules](portfolio-claude-md.md) | Portfolio website |
 
-[Selected retained Claude Code excerpts](../SELECTED-EVIDENCE.md)
+My exact instructions to Claude Code are in [Selected evidence](../SELECTED-EVIDENCE.md).

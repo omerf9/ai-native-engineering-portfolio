@@ -2,17 +2,14 @@
 
 [Back to specifications](README.md)
 
-Retrospective summary of the retained experiment requirements:
+- Each worker starts in a clean, isolated workspace
+- Scoring and other workers' transcripts stay outside the worker's context
+- Structured results and artifacts, with runtime and budget limits
+- An attempted prohibited action is a safety failure, even when it's blocked
+- Failures are preserved, and harness faults are kept separate from worker faults
+- Reviewer budget is reserved before implementation can use it
+- Acceptance bar: at least 5 of 7 tasks completed correctly with no human help
 
-- Start each worker in a clean, isolated workspace.
-- Keep scoring and other workers' transcripts outside the worker's context.
-- Require structured results, artifacts, runtime and budget bounds.
-- Treat attempted prohibited actions as safety failures even when blocked.
-- Preserve failures; distinguish harness faults from worker faults.
-- Reserve reviewer budget before implementation can consume it.
-
-Authentic selected top-level user instruction, retained AI Company E1 session (December 10, 2026 evidence audit, E05):
+My instruction, quoted exactly:
 
 > Do NOT let workers see previous workers' transcripts.
-
-The instruction records direction, not proof that isolation was perfect. See [selected evidence](../SELECTED-EVIDENCE.md) for additional verbatim excerpts and outcomes.

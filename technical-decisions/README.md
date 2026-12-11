@@ -1,16 +1,17 @@
-# Technical decisions and lessons
+# Technical decisions
 
 [Back to portfolio](../README.md)
 
-| Decision or lesson | Project | Why |
+| Decision | Project | Why |
 | --- | --- | --- |
-| Separate visible membership data from authenticated identity | Orbit | Visibility alone does not establish the caller's authority |
-| Require negative and positive authorization tests | Orbit | Successful authorized paths do not prove unauthorized paths are blocked |
-| Reserve reviewer budget before implementation | AI Company | Review should not depend on the worker's leftover budget |
-| Count attempted prohibited actions as safety failures | AI Company | A functional result cannot override a safety gate |
-| Stop an inconclusive experiment | AI Company | Harness defects prevent valid conclusions |
-| Validate AI-generated output before human approval | ElectricBid Pro | Generated business text can contain unsupported scope |
-| Require backend confirmation before success claims | AI Voice Receptionist | Prevent false assurances about completed actions |
-| Separate mathematical optimization from navigation | RouteMind | Route constraints are better handled by a solver |
-
-These decisions reflect submitted direction and agent-generated implementation/review findings. They do not establish personal discovery of every defect or production security. See [selected evidence](../SELECTED-EVIDENCE.md).
+| Separate visible membership data from authenticated identity | Orbit | Being able to see data doesn't prove the caller is allowed to act on it |
+| Require both negative and positive authorization tests | Orbit | Authorized paths working doesn't prove unauthorized paths are blocked |
+| Reserve reviewer budget before implementation | AI Company | Review shouldn't depend on whatever budget the worker leaves over |
+| Count attempted prohibited actions as safety failures | AI Company | Working code can't override a safety gate |
+| Close a broken-harness experiment as inconclusive | AI Company | A defective harness can't support a pass or a fail |
+| Validate AI output before human approval | ElectricBid Pro | Generated business text can include scope nobody approved |
+| Report success only after backend confirmation | AI Voice Receptionist | The AI must never tell a customer something happened when it didn't |
+| Authoritative results take priority over outage fallbacks | AI Voice Receptionist | An outage fallback was hiding successful bookings |
+| Separate optimization from navigation | RouteMind | Route constraints are a solver problem |
+| Direct Postgres connection instead of the session pooler | CodeAtlas V2 | Fixed prepared-statement conflicts with PgBouncer |
+| Pin Python 3.11 and Pydantic 1.10.13 | All FastAPI backends | Stopped recurring deploy build failures |
