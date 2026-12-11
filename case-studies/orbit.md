@@ -4,6 +4,14 @@
 
 Orbit is a digital loyalty platform for businesses. It includes a web dashboard, staff scanning workflow and database-backed loyalty transactions.
 
+## Screenshots
+
+The [public web app](https://orbit-web-sage.vercel.app/) shows a sample loyalty card and the entry point for business onboarding.
+
+![Orbit’s public loyalty card preview](../demos/screenshots/orbit-loyalty-preview.jpg)
+
+![Orbit’s business account creation form](../demos/screenshots/orbit-business-onboarding.jpg)
+
 ## My direction
 
 I requested a read-only baseline audit before changes, separated architecture, implementation, testing and security-review roles, and authorized one validated authorization remediation at a time. I required negative and positive permission cases and a report of remaining risks.
